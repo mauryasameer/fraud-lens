@@ -1,6 +1,6 @@
 meerax[llm,imbalance]==1.10.4
 xgboost==3.4.1
-kaggle==2.2.5
+kaggle==2.2.6
 scipy==1.18.1
 ruff==0.17.6
 pytest-mock==3.17.0
